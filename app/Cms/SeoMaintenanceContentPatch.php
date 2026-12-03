@@ -47,6 +47,10 @@ class SeoMaintenanceContentPatch
                 'Todos têm helpdesk por WhatsApp, portal do cliente e e-mail. O Basic tem backups semanais, checagem de disponibilidade diária, inspeção visual mensal e 2h técnicas para ajustes por mês. O Standard passa a checagem para horária, a inspeção para semanal, as horas para 4h e inclui monitoramento de segurança. O Pro tem atendimento prioritário, backups diários, inspeção visual duas vezes por semana, 8h técnicas por mês e testes de checkout semanais.',
             ],
             [
+                'Todos têm helpdesk por WhatsApp, portal do cliente e e-mail. O <strong>Basic</strong> tem backups semanais, checagem de disponibilidade diária, inspeção visual mensal e 1h técnica para ajustes por mês. O <strong>Standard</strong> passa a checagem para horária, a inspeção para semanal, as horas para <strong>3h</strong> e inclui monitoramento de segurança. O <strong>Pro</strong> tem <strong>atendimento prioritário</strong>, backups diários, inspeção visual duas vezes por semana, <strong>6h</strong> técnicas por mês e testes de checkout semanais.',
+                'Todos têm helpdesk por WhatsApp, portal do cliente e e-mail. O <strong>Basic</strong> tem backups semanais, checagem de disponibilidade diária, inspeção visual mensal e 2h técnicas para ajustes por mês. O <strong>Standard</strong> passa a checagem para horária, a inspeção para semanal, as horas para <strong>4h</strong> e inclui monitoramento de segurança. O <strong>Pro</strong> tem <strong>atendimento prioritário</strong>, backups diários, inspeção visual duas vezes por semana, <strong>8h</strong> técnicas por mês e testes de checkout semanais.',
+            ],
+            [
                 'São horas reservadas para pedir ajustes, correções ou melhorias no site. O Basic inclui 1h por mês, o Standard 3h e o Pro 6h.',
                 'São horas reservadas para pedir ajustes, correções ou melhorias no site. O Basic inclui 2h por mês, o Standard 4h e o Pro 8h.',
             ],
@@ -57,6 +61,10 @@ class SeoMaintenanceContentPatch
                 'All plans include helpdesk via WhatsApp, client portal, and email. Basic offers weekly backups, daily uptime checks, monthly visual inspection, and 2 technical hours for adjustments per month. Standard upgrades to hourly checks, weekly inspection, 4 hours, and adds security monitoring. Pro includes priority support, daily backups, visual inspection twice a week, 8 technical hours per month, and weekly checkout testing.',
             ],
             [
+                'All plans include helpdesk via WhatsApp, client portal, and email. <strong>Basic</strong> offers weekly backups, daily uptime checks, monthly visual inspection, and 1 technical hour for adjustments per month. <strong>Standard</strong> upgrades to hourly checks, weekly inspection, 3 hours, and adds security monitoring. <strong>Pro</strong> includes <strong>priority support</strong>, daily backups, visual inspection twice a week, <strong>6</strong> technical hours per month, and weekly checkout testing.',
+                'All plans include helpdesk via WhatsApp, client portal, and email. <strong>Basic</strong> offers weekly backups, daily uptime checks, monthly visual inspection, and 2 technical hours for adjustments per month. <strong>Standard</strong> upgrades to hourly checks, weekly inspection, 4 hours, and adds security monitoring. <strong>Pro</strong> includes <strong>priority support</strong>, daily backups, visual inspection twice a week, <strong>8</strong> technical hours per month, and weekly checkout testing.',
+            ],
+            [
                 'These are hours set aside for you to request changes, fixes, or improvements to your site. Basic includes 1 hour per month, Standard 3 hours, and Pro 6 hours.',
                 'These are hours set aside for you to request changes, fixes, or improvements to your site. Basic includes 2 hours per month, Standard 4 hours, and Pro 8 hours.',
             ],
@@ -65,6 +73,10 @@ class SeoMaintenanceContentPatch
             [
                 'Todos cuentan con helpdesk por WhatsApp, portal del cliente y correo electrónico. El Basic incluye backups semanales, chequeo de disponibilidad diario, inspección visual mensual y 1h técnica para ajustes al mes. El Standard pasa el chequeo a cada hora, la inspección a semanal, las horas a 3h y suma monitoreo de seguridad. El Pro ofrece atención prioritaria, backups diarios, inspección visual dos veces por semana, 6h técnicas al mes y pruebas de checkout semanales.',
                 'Todos cuentan con helpdesk por WhatsApp, portal del cliente y correo electrónico. El Basic incluye backups semanales, chequeo de disponibilidad diario, inspección visual mensual y 2h técnicas para ajustes al mes. El Standard pasa el chequeo a cada hora, la inspección a semanal, las horas a 4h y suma monitoreo de seguridad. El Pro ofrece atención prioritaria, backups diarios, inspección visual dos veces por semana, 8h técnicas al mes y pruebas de checkout semanales.',
+            ],
+            [
+                'Todos cuentan con helpdesk por WhatsApp, portal del cliente y correo electrónico. El <strong>Basic</strong> incluye backups semanales, chequeo de disponibilidad diario, inspección visual mensual y 1h técnica para ajustes al mes. El <strong>Standard</strong> pasa el chequeo a cada hora, la inspección a semanal, las horas a <strong>3h</strong> y suma monitoreo de seguridad. El <strong>Pro</strong> ofrece <strong>atención prioritaria</strong>, backups diarios, inspección visual dos veces por semana, <strong>6h</strong> técnicas al mes y pruebas de checkout semanales.',
+                'Todos cuentan con helpdesk por WhatsApp, portal del cliente y correo electrónico. El <strong>Basic</strong> incluye backups semanales, chequeo de disponibilidad diario, inspección visual mensual y 2h técnicas para ajustes al mes. El <strong>Standard</strong> pasa el chequeo a cada hora, la inspección a semanal, las horas a <strong>4h</strong> y suma monitoreo de seguridad. El <strong>Pro</strong> ofrece <strong>atención prioritaria</strong>, backups diarios, inspección visual dos veces por semana, <strong>8h</strong> técnicas al mes y pruebas de checkout semanales.',
             ],
             [
                 'Son horas reservadas para pedir ajustes, correcciones o mejoras en el sitio. Basic incluye 1h al mes, Standard 3h y Pro 6h.',

@@ -81,7 +81,7 @@ class SeoMaintenanceContentPatchTest extends TestCase
                             'items' => [
                                 [
                                     'question' => 'Qual a diferença entre os planos?',
-                                    'answer' => '<p>Todos têm helpdesk por WhatsApp, portal do cliente e e-mail. O Basic tem backups semanais, checagem de disponibilidade diária, inspeção visual mensal e 1h técnica para ajustes por mês. O Standard passa a checagem para horária, a inspeção para semanal, as horas para 3h e inclui monitoramento de segurança. O Pro tem atendimento prioritário, backups diários, inspeção visual duas vezes por semana, 6h técnicas por mês e testes de checkout semanais.</p>',
+                                    'answer' => '<p>Todos têm helpdesk por WhatsApp, portal do cliente e e-mail. O <strong>Basic</strong> tem backups semanais, checagem de disponibilidade diária, inspeção visual mensal e 1h técnica para ajustes por mês. O <strong>Standard</strong> passa a checagem para horária, a inspeção para semanal, as horas para <strong>3h</strong> e inclui monitoramento de segurança. O <strong>Pro</strong> tem <strong>atendimento prioritário</strong>, backups diários, inspeção visual duas vezes por semana, <strong>6h</strong> técnicas por mês e testes de checkout semanais.</p>',
                                 ],
                                 [
                                     'question' => 'O que são as horas técnicas?',
@@ -133,8 +133,9 @@ class SeoMaintenanceContentPatchTest extends TestCase
         $this->assertStringContainsString('Landing pages a partir de R$ 350,00', $web->content['sections'][0]['data']['items'][1]['answer']);
 
         $this->assertStringContainsString('2h técnicas para ajustes por mês', $maintenance->content['sections'][0]['data']['items'][0]['answer']);
-        $this->assertStringContainsString('as horas para 4h', $maintenance->content['sections'][0]['data']['items'][0]['answer']);
-        $this->assertStringContainsString('8h técnicas por mês', $maintenance->content['sections'][0]['data']['items'][0]['answer']);
+        $this->assertStringContainsString('as horas para <strong>4h</strong>', $maintenance->content['sections'][0]['data']['items'][0]['answer']);
+        $this->assertStringContainsString('<strong>8h</strong> técnicas por mês', $maintenance->content['sections'][0]['data']['items'][0]['answer']);
+        $this->assertStringNotContainsString('1h técnica para ajustes', $maintenance->content['sections'][0]['data']['items'][0]['answer']);
         $this->assertStringContainsString('Basic inclui 2h por mês, o Standard 4h e o Pro 8h', $maintenance->content['sections'][0]['data']['items'][1]['answer']);
         $this->assertSame('Manutenção de sites Wordpress a R$ 290,00 | Quatro Ventos', $maintenance->seo_title);
 
