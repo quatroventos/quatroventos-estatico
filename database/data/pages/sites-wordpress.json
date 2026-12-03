@@ -197,11 +197,11 @@
           },
           {
             "question": "O site inclui manutenção?",
-            "answer": "<p>30 dias de garantia. Depois, os planos de manutenção cobrem atualizações, backups e segurança. <a href=\"/manutencao-de-sites\">Manutenção de sites e WordPress</a></p>"
+            "answer": "<p>30 dias de garantia. Depois, os planos de manutenção cobrem atualizações, backups e segurança. <a href=\"/manutencao-de-sites-wordpress\">Manutenção de sites e WordPress</a></p>"
           },
           {
             "question": "WordPress é seguro?",
-            "answer": "<p>É, quando mantido. Invasões em WordPress costumam explorar plugin ou tema desatualizado, e uma rotina de atualização, backup e monitoramento fecha essa porta. Por isso oferecemos <a href=\"/manutencao-de-sites\">manutenção de sites</a> e, se o pior acontecer, a <a href=\"/recuperacao-de-site-wordpress\">recuperação de WordPress invadido</a>.</p>"
+            "answer": "<p>É, quando mantido. Invasões em WordPress costumam explorar plugin ou tema desatualizado, e uma rotina de atualização, backup e monitoramento fecha essa porta. Por isso oferecemos <a href=\"/manutencao-de-sites-wordpress\">manutenção de sites</a> e, se o pior acontecer, a <a href=\"/recuperacao-de-site-wordpress\">recuperação de WordPress invadido</a>.</p>"
           },
           {
             "question": "Quanto custa e quanto tempo leva?",

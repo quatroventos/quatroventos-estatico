@@ -196,7 +196,7 @@
         "items": [
           {
             "question": "Qual a diferença entre os planos?",
-            "answer": "<p>Todos têm helpdesk por WhatsApp, portal do cliente e e-mail. O Basic tem backups semanais, checagem de disponibilidade diária, inspeção visual mensal e 1h técnica por mês. O Standard passa a checagem para horária, a inspeção para semanal, as horas para 3h e inclui monitoramento de segurança. O Pro tem atendimento prioritário, backups diários, inspeção visual duas vezes por semana, 6h técnicas por mês e testes de checkout semanais.</p>"
+            "answer": "<p>Todos têm helpdesk por WhatsApp, portal do cliente e e-mail. O Basic tem backups semanais, checagem de disponibilidade diária, inspeção visual mensal e 2h técnicas para ajustes por mês. O Standard passa a checagem para horária, a inspeção para semanal, as horas para 4h e inclui monitoramento de segurança. O Pro tem atendimento prioritário, backups diários, inspeção visual duas vezes por semana, 8h técnicas por mês e testes de checkout semanais.</p>"
           },
           {
             "question": "Com que frequência são feitos os backups?",
@@ -204,7 +204,7 @@
           },
           {
             "question": "O que são as horas técnicas?",
-            "answer": "<p>Horas por mês para alterações e melhorias no site: 1h no Basic, 3h no Standard e 6h no Pro.</p>"
+            "answer": "<p>São horas reservadas para pedir ajustes, correções ou melhorias no site. O Basic inclui 2h por mês, o Standard 4h e o Pro 8h.</p>"
           },
           {
             "question": "De quanto tempo é o contrato?",

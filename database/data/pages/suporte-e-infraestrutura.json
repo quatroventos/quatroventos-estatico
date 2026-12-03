@@ -33,8 +33,8 @@
           },
           {
             "title": "Manutenção de sites",
-            "body": "<p>Planos a partir de R$ 350/mês.</p>",
-            "href": "/manutencao-de-sites"
+            "body": "<p>Planos a partir de R$ 290/mês.</p>",
+            "href": "/manutencao-de-sites-wordpress"
           },
           {
             "title": "Recuperação de WordPress",
@@ -106,7 +106,7 @@
           },
           {
             "question": "Qual a diferença entre sustentação de software e manutenção de sites?",
-            "answer": "<p>A sustentação é o suporte contínuo a sistemas em produção. A manutenção cuida de sites e WordPress, com planos a partir de R$ 350/mês. <a href=\"/manutencao-de-sites\">Manutenção de sites</a></p>"
+            "answer": "<p>A sustentação é o suporte contínuo a sistemas em produção. A manutenção cuida de sites e WordPress, com planos a partir de R$ 350/mês. <a href=\"/manutencao-de-sites-wordpress\">Manutenção de sites</a></p>"
           },
           {
             "question": "Hospedagem ou VPS?",
@@ -118,7 +118,7 @@
           },
           {
             "question": "Quanto custa cada serviço?",
-            "answer": "<p>A <a href=\"/manutencao-de-sites\">manutenção de sites</a> parte de R$ 350 por mês, a <a href=\"/hospedagem-de-sites\">hospedagem de sites</a> de R$ 45 por mês e a <a href=\"/vps-e-infraestrutura\">VPS gerenciada</a> de R$ 250 por mês. <a href=\"/sustentacao-de-software\">Sustentação de software</a> e <a href=\"/recuperacao-de-site-wordpress\">recuperação de WordPress</a> têm valor conforme o sistema. [PREENCHER: preço a partir de de sustentação e de recuperação]</p>"
+            "answer": "<p>A <a href=\"/manutencao-de-sites-wordpress\">manutenção de sites</a> parte de R$ 350 por mês, a <a href=\"/hospedagem-de-sites\">hospedagem de sites</a> de R$ 45 por mês e a <a href=\"/vps-e-infraestrutura\">VPS gerenciada</a> de R$ 250 por mês. <a href=\"/sustentacao-de-software\">Sustentação de software</a> e <a href=\"/recuperacao-de-site-wordpress\">recuperação de WordPress</a> têm valor conforme o sistema. [PREENCHER: preço a partir de de sustentação e de recuperação]</p>"
           }
         ]
       }

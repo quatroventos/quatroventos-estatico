@@ -165,7 +165,7 @@
           },
           {
             "question": "Como evitar uma nova invasão?",
-            "answer": "<p>Com WordPress, plugins e tema atualizados, backups e monitoramento. É o que cobre o plano de manutenção. <a href=\"/manutencao-de-sites\">Manutenção de sites</a></p>"
+            "answer": "<p>Com WordPress, plugins e tema atualizados, backups e monitoramento. É o que cobre o plano de manutenção. <a href=\"/manutencao-de-sites-wordpress\">Manutenção de sites</a></p>"
           },
           {
             "question": "Meu WordPress foi invadido. O que fazer nos primeiros minutos?",
@@ -173,7 +173,7 @@
           },
           {
             "question": "Quanto custa a recuperação?",
-            "answer": "<p>Depende do tamanho do site e da extensão da invasão, avaliados na primeira análise. [PREENCHER: preço a partir de da recuperação] Depois de recuperado, o site pode entrar num plano de <a href=\"/manutencao-de-sites\">manutenção de sites</a>.</p>"
+            "answer": "<p>Depende do tamanho do site e da extensão da invasão, avaliados na primeira análise. [PREENCHER: preço a partir de da recuperação] Depois de recuperado, o site pode entrar num plano de <a href=\"/manutencao-de-sites-wordpress\">manutenção de sites</a>.</p>"
           }
         ]
       }

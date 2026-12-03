@@ -313,7 +313,7 @@
           },
           {
             "question": "Hospedagem ou VPS?",
-            "answer": "<p>A hospedagem atende sites e lojas em WordPress, com cPanel e e-mails. Aplicações, APIs, n8n e sistemas que precisam de ambiente próprio vão melhor em uma <a href=\"/vps-e-infraestrutura\">VPS gerenciada</a>; e para quem não quer cuidar das atualizações do site, há a <a href=\"/manutencao-de-sites\">manutenção de sites</a>.</p>"
+            "answer": "<p>A hospedagem atende sites e lojas em WordPress, com cPanel e e-mails. Aplicações, APIs, n8n e sistemas que precisam de ambiente próprio vão melhor em uma <a href=\"/vps-e-infraestrutura\">VPS gerenciada</a>; e para quem não quer cuidar das atualizações do site, há a <a href=\"/manutencao-de-sites-wordpress\">manutenção de sites</a>.</p>"
           }
         ]
       }
